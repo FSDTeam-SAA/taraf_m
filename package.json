@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
-    "all" : "git push origin main && git push vercel"
+    "all": "git push origin main && git push vercel"
   },
   "dependencies": {
     "@edgestore/react": "^0.5.3",
